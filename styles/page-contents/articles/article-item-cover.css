@@ -1,0 +1,16 @@
+.article-item__cover {
+    width: 100%;
+    height: 60%;
+    object-fit: cover;
+    border-bottom: var(--border-1-neutral-200);
+}
+
+.article-item__body:has(.article-item__cover) .article-item__description {
+    padding: var(--spacing-m) var(--spacing-l);
+    font-size: var(--size-text-xs);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}

@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Cactus+Classical+Serif&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('./styles/page-contents/article/style.css');
+@import url('./styles/page-contents/articles/style.css');
+
+@import url('/styles/common/adaptive.css');
+@import url('/styles/common/article-form.css');
+@import url('./styles/common/confirm.css');
+@import url('./styles/common/cover-upload.css');
+@import url('/styles/common/editorjs.css');
+@import url('/styles/common/general.css');
+@import url('/styles/common/main.css');
+@import url('/styles/common/modal.css');
+@import url('/styles/common/page.css');
+@import url('/styles/common/reset.css');
+@import url('/styles/common/root.css');

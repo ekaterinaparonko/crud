@@ -1,0 +1,139 @@
+@media (min-width: 1921px) {
+    html {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 1920px) {
+    html {
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 1440px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 1200px) {
+    html {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 1024px) {
+    html {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    html {
+        font-size: 13px;
+    }
+
+    .article-filters {
+        position: unset;
+    }
+
+    .article-container__list {
+        padding: var(--spacing-xxl) var(--spacing-s) !important;
+        grid-template-columns: auto;
+    }
+
+    .article-filters__row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .article-filters__separator {
+        margin: var(--spacing-m) 0;
+        width: 100%;
+        height: var(--article-filter-separator-width);
+    }
+    
+    .article-filters__search {
+        width: 100%;
+    }
+    
+    .article-filters__sort {
+        width: 100%;
+    }
+    
+    .article-filters__sort .multi-select {
+        flex: 1;
+    }
+    
+    .article-filters__tabs {
+        width: 100%;
+        flex-direction: column;
+    }
+    
+    .article-filters__tab {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .article-filters__tags {
+        width: 100%;
+    }
+    
+    .article-filters__tags .multi-select {
+        flex: 1;
+    }
+    
+    .multi-select__dropdown {
+        min-width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    html {
+        font-size: 12px;
+    }
+
+    .page-content {
+        padding: var(--spacing-xxl) !important;
+    }
+
+    .article-container__add-button,
+    .article-container__filter-toggle-button {
+        width: calc(var(--size-icon-s) * 1.3);
+        height: calc(var(--size-icon-s) * 1.3);
+    }
+
+    .article-container__filter-toggle-button svg {
+        width: calc(var(--size-text-xxl) * 0.8);
+        height: calc(var(--size-text-xxl) * 0.8);
+    }
+
+    .article-container__add-button svg {
+        width: calc(var(--size-text-xxl) * 1);
+        height: calc(var(--size-text-xxl) * 1);
+    }
+
+    .article-item {
+        width: 100% !important;
+    }
+}
+
+@media (max-width: 425px) {
+    html {
+        font-size: 11px;
+    }
+
+    .article-item__actions {
+        justify-content: space-evenly;
+    }
+
+    .page-content {
+        padding: var(--spacing-l) !important;
+    }
+
+    .modal__window {
+        width: 100% !important;
+        height: 100% !important;
+        border-radius: 0 !important;
+    }
+}

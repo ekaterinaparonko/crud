@@ -1,0 +1,155 @@
+:root {
+    --spacing-scale-index: 1.5;
+    --spacing-xxs: 0.2em;
+    --spacing-xs: calc(var(--spacing-xxs) * var(--spacing-scale-index));
+    --spacing-s: calc(var(--spacing-xs) * var(--spacing-scale-index));
+    --spacing-m: calc(var(--spacing-s) * var(--spacing-scale-index));
+    --spacing-l: calc(var(--spacing-m) * var(--spacing-scale-index));
+    --spacing-xl: calc(var(--spacing-l) * var(--spacing-scale-index));
+    --spacing-xxl: calc(var(--spacing-xl) * var(--spacing-scale-index));
+
+    --size-icon-scale-index: 1.5;
+    --size-icon-xxs: 1em;
+    --size-icon-xs: calc(var(--size-icon-xxs) * var(--size-icon-scale-index));
+    --size-icon-s: calc(var(--size-icon-xs) * var(--size-icon-scale-index));
+    --size-icon-m: calc(var(--size-icon-s) * var(--size-icon-scale-index));
+    --size-icon-l: calc(var(--size-icon-m) * var(--size-icon-scale-index));
+    --size-icon-xl: calc(var(--size-icon-l) * var(--size-icon-scale-index));
+    --size-icon-xxl: calc(var(--size-icon-xl) * var(--size-icon-scale-index));
+
+    --size-text-scale-index: 1.2;
+    --size-text-xxs: calc(var(--size-text-xs) / var(--size-text-scale-index));
+    --size-text-xs: calc(var(--size-text-s) / var(--size-text-scale-index));
+    --size-text-s: 1em;
+    --size-text-m: calc(var(--size-text-s) * var(--size-text-scale-index));
+    --size-text-l: calc(var(--size-text-m) * var(--size-text-scale-index));
+    --size-text-xl: calc(var(--size-text-l) * var(--size-text-scale-index));
+    --size-text-xxl: calc(var(--size-text-xl) * var(--size-text-scale-index));
+
+    --text-line-height-title: 1.3;
+    --text-line-height-paragraph: 1.44;
+
+    --font-family-base: "Montserrat", sans-serif;
+    --font-family-article: "Cactus Classical Serif", serif;
+
+    --color-neutral-min: #ffffff;
+    --color-neutral-100: #f9f9f9;
+    --color-neutral-200: #efefef;
+    --color-neutral-300: #dedede;
+    --color-neutral-400: #a2a2a2;
+    --color-neutral-500: #858585;
+    --color-neutral-600: #333333;
+    --color-neutral-700: #3a3a3a;
+    --color-neutral-800: #242424;
+    --color-neutral-900: #131313;
+    --color-neutral-max: #000000;
+
+    --color-neutral-min-transparent-100: #ffffff15;
+    --color-neutral-min-transparent-200: #ffffff2e;
+    --color-neutral-min-transparent-300: #ffffff52;
+    --color-neutral-min-transparent-400: #ffffff65;
+    --color-neutral-min-transparent-500: #ffffffcd;
+
+    --color-neutral-max-transparent-100: #00000015;
+    --color-neutral-max-transparent-200: #0000002e;
+    --color-neutral-max-transparent-300: #00000052;
+    --color-neutral-max-transparent-400: #00000065;
+    --color-neutral-max-transparent-500: #000000cd;
+
+    --color-notice-300: #fef08a;
+    --color-notice-400: #fde047;
+    --color-notice-500: #eab308;
+
+    --color-warning-300: #fed7aa;
+    --color-warning-400: #fb923c;
+    --color-warning-500: #f97316;
+
+    --color-danger-300: #ff4f4f;
+    --color-danger-400: #e42d2d;
+    --color-danger-500: #c81f1f;
+
+    --border-transparent: 1px solid transparent;
+
+    --border-1-neutral-100: 1px solid var(--color-neutral-100);
+    --border-1-neutral-200: 1px solid var(--color-neutral-200);
+    --border-1-neutral-300: 1px solid var(--color-neutral-300);
+    --border-1-neutral-400: 1px solid var(--color-neutral-400);
+    --border-1-neutral-500: 1px solid var(--color-neutral-500);
+    --border-1-neutral-600: 1px solid var(--color-neutral-600);
+    --border-1-neutral-700: 1px solid var(--color-neutral-700);
+    --border-1-neutral-800: 1px solid var(--color-neutral-800);
+    --border-1-neutral-900: 1px solid var(--color-neutral-900);
+
+    --border-2-neutral-100: 2px solid var(--color-neutral-100);
+    --border-2-neutral-200: 2px solid var(--color-neutral-200);
+    --border-2-neutral-300: 2px solid var(--color-neutral-300);
+    --border-2-neutral-400: 2px solid var(--color-neutral-400);
+    --border-2-neutral-500: 2px solid var(--color-neutral-500);
+    --border-2-neutral-600: 2px solid var(--color-neutral-600);
+    --border-2-neutral-700: 2px solid var(--color-neutral-700);
+    --border-2-neutral-800: 2px solid var(--color-neutral-800);
+    --border-2-neutral-900: 2px solid var(--color-neutral-900);
+
+    --border-3-neutral-100: 3px solid var(--color-neutral-100);
+    --border-3-neutral-200: 3px solid var(--color-neutral-200);
+    --border-3-neutral-300: 3px solid var(--color-neutral-300);
+    --border-3-neutral-400: 3px solid var(--color-neutral-400);
+    --border-3-neutral-500: 3px solid var(--color-neutral-500);
+    --border-3-neutral-600: 3px solid var(--color-neutral-600);
+    --border-3-neutral-700: 3px solid var(--color-neutral-700);
+    --border-3-neutral-800: 3px solid var(--color-neutral-800);
+    --border-3-neutral-900: 3px solid var(--color-neutral-900);
+
+    --border-rounding-100: 0.125em;
+    --border-rounding-200: 0.25em;
+    --border-rounding-300: 0.375em;
+    --border-rounding-400: 0.5em;
+    --border-rounding-500: 0.625em;
+
+    --shadow-neutral-large: 0px 0px 120px 0px #0000000a;
+
+    --speed-100: 100ms;
+    --speed-200: 200ms;
+    --speed-300: 300ms;
+
+    --header-height: 5em;
+
+    --article-searcing-math-color: #fef08a;
+
+    --article-filter-select-min-width: 12.5em;
+    --article-filter-select-min-height: 2.5em;
+    --article-filter-dropdown-min-width: 15.625em;
+    --article-filter-dropdown-max-height: 15.625em;
+    
+    --article-filter-separator-width: 1px;
+    --article-filter-separator-height: 3em;
+
+    --article-filter-check-icon-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1jaGVjay1pY29uIGx1Y2lkZS1jaGVjayI+PHBhdGggZD0iTTIwIDYgOSAxN2wtNS01Ii8+PC9zdmc+');
+
+    --article-add-button-width: 4em;
+    --article-add-button-height: 4em;
+
+    --article-form-item-width: 4em;
+    --article-textarea-height: 6.5em;
+    --article-image-height: 15em;
+
+    --article-form-actions-separator-width: 1px;
+    --article-form-actions-separator-heigth: 1.5em;
+
+    --article-item-width: 28em;
+    --article-item-height: fit-content;
+
+    --article-item-image-height: 15em;
+    --article-item-header-height: 25%;
+
+    --article-item-actions-separator-width: 1px;
+    --article-item-actions-separator-height: 2em;
+
+    --article-item-status-blur: 5px;
+
+    --article-container-width: min(max(80%, 320px), 1000px);
+
+    --modal-width: min(max(60%, 320px), 650px);
+    --modal-heigth: 75%;
+    --modal-header-height: 3.75em;
+}

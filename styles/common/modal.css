@@ -1,0 +1,55 @@
+.modal {
+    position: fixed;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background-color: var(--color-neutral-max-transparent-100);
+}
+
+.modal__window {
+    width: var(--modal-width);
+    height: var(--modal-heigth);
+    background-color: var(--color-neutral-min);
+    border-radius: calc(var(--border-rounding-500) * 2);
+    box-shadow: var(--shadow-neutral-large);
+}
+
+.modal__window__header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-l);
+    height: var(--modal-header-height);
+    border-bottom: var(--border-1-neutral-200);
+}
+
+.modal__window__header__title {
+    padding: var(--spacing-xs);
+    font-size: var(--size-text-m);
+}
+
+.modal__window__header__close-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: var(--size-icon-s);
+    height: var(--size-icon-s);
+    cursor: pointer;
+}
+
+.modal__window__header__close-button svg {
+    width: 100%;
+    height: auto;
+    transform: rotate(45deg);
+}
+
+.modal__window__body {
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+    height: calc(100% - var(--modal-header-height));
+}

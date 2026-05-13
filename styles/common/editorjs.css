@@ -1,0 +1,8 @@
+#editorjs {
+    padding: var(--spacing-l) 0;
+    padding-left: var(--spacing-l);
+    font-family: var(--font-family-base);
+    border-top: var(--border-1-neutral-300);
+    border-bottom: var(--border-1-neutral-300);
+    background-color: var(--color-neutral-min);
+}
